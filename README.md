@@ -1,9 +1,6 @@
 # rmixes 
 
-La CostaRica de Tinoco esta en el pasado detras de tempanos superfrios en donde los vivasos se juegan la vida de viajar por el tiempo, cuando algun Buffalo corre por las laderas del Irazu y llega a Tibas todos saben que en bajo piuses crecen arboles gigantes y ya no esta de moda vivir en boababs. A los buffalos de los frios hay que matarlos, son puro pellejo y cuentan puras mentiras.
-
- Don Federico Tinoco es socio de Sir Henry Morgan en algunos bares de SanJose, se disfraza de viejo pachuco ,vende piedra , perico y puros de mota. El
- jefe de los esbirros manda a todos los piedreros , los llama por telefono y les dice que vengan al Carnaval !!....
+CarNaval !! CarNaval !
 
 Play At Music Youtube:
 
