@@ -1,10 +1,27 @@
 # rmixes 
 
-CarNaval !! CarNaval !
+Hanging out by the state line
 
-En los Tiempos del Bar Safari alla en 1992 ...
+Turning holy water into wine
+
+Drinkin' it down, oh
+
+I'm on a bus, on a psychedelic trip
+
+Reading murder books, tryin' to stay hip
+
+I'm thinkin' of you, you're out there so
+
+Say your prayers
+
+Say your prayers
+
+Say your prayers
+
 
 Play At Music Youtube:
+
+Buffalo Soldier - RedWall Dub intro https://youtu.be/8jdBU1dYKRk
 
 El Gran Varon -Ojala Intro https://music.youtube.com/watch?v=seScrE-vXCI
 
